@@ -1,4 +1,4 @@
-quay.io/ceph/ceph:v21.2.0
+quay.io/ceph/ceph:v21.2.1
 quay.io/prometheus/prometheus:v3.6.0
 docker.io/grafana/loki:3.0.0
 docker.io/grafana/promtail:3.0.0
